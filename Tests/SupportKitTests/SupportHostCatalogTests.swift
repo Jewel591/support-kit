@@ -16,6 +16,17 @@ struct SupportHostCatalogTests {
         )
     }
 
+    @Test("Towa resolves its own App Store product page")
+    func towaResolvesAppStoreURLs() {
+        let host = SupportHostCatalog.host(for: "com.linliao.Towa")
+
+        #expect(host?.appStoreURL?.absoluteString == "https://apps.apple.com/app/id6844894540")
+        #expect(
+            host?.reviewURL?.absoluteString
+                == "https://apps.apple.com/app/id6844894540?action=write-review"
+        )
+    }
+
     @Test("Registered unpublished hosts omit App Store actions")
     func unpublishedHostOmitsAppStoreActions() {
         let host = SupportHostCatalog.host(for: "com.linliao.KneeCue")
