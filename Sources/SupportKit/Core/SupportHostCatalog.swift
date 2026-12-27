@@ -29,6 +29,7 @@ enum SupportHostCatalog {
         SupportHost(bundleIdentifier: "com.linliao.SupaMate", appStoreID: "6791957298"),
         SupportHost(bundleIdentifier: "com.linliao.LastTime", appStoreID: "6762844702"),
         SupportHost(bundleIdentifier: "com.liaolin.apper", appStoreID: "6792308429"),
+        SupportHost(bundleIdentifier: "com.linliao.PhotoSweep", appStoreID: "6850252197"),
         SupportHost(bundleIdentifier: "com.linliao.KneeCue", appStoreID: nil),
         SupportHost(bundleIdentifier: "com.linliao.Wobink", appStoreID: nil),
     ]
