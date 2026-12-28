@@ -16,6 +16,17 @@ struct SupportHostCatalogTests {
         )
     }
 
+    @Test("PhotoSweep resolves its own App Store product page")
+    func photoSweepResolvesAppStoreURLs() {
+        let host = SupportHostCatalog.host(for: "com.linliao.PhotoSweep")
+
+        #expect(host?.appStoreURL?.absoluteString == "https://apps.apple.com/app/id6850252197")
+        #expect(
+            host?.reviewURL?.absoluteString
+                == "https://apps.apple.com/app/id6850252197?action=write-review"
+        )
+    }
+
     @Test("Registered unpublished hosts omit App Store actions")
     func unpublishedHostOmitsAppStoreActions() {
         let host = SupportHostCatalog.host(for: "com.linliao.KneeCue")
