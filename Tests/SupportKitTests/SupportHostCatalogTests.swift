@@ -16,6 +16,17 @@ struct SupportHostCatalogTests {
         )
     }
 
+    @Test("Towa resolves its own App Store product page")
+    func towaResolvesAppStoreURLs() {
+        let host = SupportHostCatalog.host(for: "com.linliao.Towa")
+
+        #expect(host?.appStoreURL?.absoluteString == "https://apps.apple.com/app/id6844894540")
+        #expect(
+            host?.reviewURL?.absoluteString
+                == "https://apps.apple.com/app/id6844894540?action=write-review"
+        )
+    }
+
     @Test("PhotoSweep resolves its own App Store product page")
     func photoSweepResolvesAppStoreURLs() {
         let host = SupportHostCatalog.host(for: "com.linliao.PhotoSweep")

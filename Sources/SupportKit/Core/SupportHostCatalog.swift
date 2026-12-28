@@ -26,6 +26,7 @@ enum SupportHostCatalog {
         SupportHost(bundleIdentifier: "weisenjoytech.mono-finance", appStoreID: "6670716062"),
         SupportHost(bundleIdentifier: "com.weisenjoytech.CodeCat", appStoreID: "6749771947"),
         SupportHost(bundleIdentifier: "weisenjoytech.Filmo", appStoreID: "6741805793"),
+        SupportHost(bundleIdentifier: "com.linliao.Towa", appStoreID: "6844894540"),
         SupportHost(bundleIdentifier: "com.linliao.SupaMate", appStoreID: "6791957298"),
         SupportHost(bundleIdentifier: "com.linliao.LastTime", appStoreID: "6762844702"),
         SupportHost(bundleIdentifier: "com.liaolin.apper", appStoreID: "6792308429"),
